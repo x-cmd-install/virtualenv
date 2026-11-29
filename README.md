@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,069 · **Forks**: 1,151 · **Open issues**: 1,488 · **Contributors**: 236
+- **Stars**: 5,069 · **Forks**: 1,151 · **Open issues**: 1,488 · **Contributors**: 235
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 13 | 202 | 0 | 47 | 0 | 157 |
-| last60d | 2026-09-29 | 30 | 320 | 0 | 51 | 0 | 293 |
-| 90d | 2026-08-30 | 48 | 446 | 0 | 59 | 0 | 440 |
-| last180d | 2026-06-01 | 62 | 503 | 0 | 67 | 0 | 512 |
-| 360d | 2025-12-03 | 80 | 619 | 0 | 98 | 0 | 653 |
-| last720d | 2024-12-08 | 98 | 730 | 0 | 148 | 0 | 829 |
+| 30d | 2026-10-30 | 13 | 199 | 0 | 47 | 0 | 157 |
+| last60d | 2026-09-30 | 28 | 319 | 0 | 51 | 0 | 293 |
+| 90d | 2026-08-31 | 48 | 445 | 0 | 59 | 0 | 440 |
+| last180d | 2026-06-02 | 62 | 503 | 0 | 67 | 0 | 512 |
+| 360d | 2025-12-04 | 80 | 619 | 0 | 98 | 0 | 653 |
+| last720d | 2024-12-09 | 98 | 730 | 0 | 148 | 0 | 829 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for virtualenv lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:46:51Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:28:22Z._
