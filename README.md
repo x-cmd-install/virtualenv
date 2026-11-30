@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 309 · **Merged PRs**: 1795 · **Open PRs**: 0 · **Closed issues**: 1488 · **Open issues**: 0 · **Commits**: 1686
+- **Releases**: 309 · **Merged PRs**: 1795 · **Open PRs**: 1 · **Closed issues**: 1488 · **Open issues**: 0 · **Commits**: 1686
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 13 | 199 | 0 | 47 | 0 | 157 |
-| last60d | 2026-09-30 | 28 | 319 | 0 | 51 | 0 | 293 |
-| 90d | 2026-08-31 | 48 | 445 | 0 | 59 | 0 | 440 |
-| last180d | 2026-06-02 | 62 | 503 | 0 | 67 | 0 | 512 |
-| 360d | 2025-12-04 | 80 | 619 | 0 | 98 | 0 | 653 |
-| last720d | 2024-12-09 | 98 | 730 | 0 | 148 | 0 | 829 |
+| 30d | 2026-10-31 | 12 | 199 | 1 | 47 | 0 | 131 |
+| last60d | 2026-10-01 | 28 | 313 | 1 | 51 | 0 | 268 |
+| 90d | 2026-09-01 | 48 | 443 | 1 | 59 | 0 | 436 |
+| last180d | 2026-06-03 | 62 | 503 | 1 | 67 | 0 | 508 |
+| 360d | 2025-12-05 | 80 | 619 | 1 | 98 | 0 | 652 |
+| last720d | 2024-12-10 | 98 | 729 | 1 | 147 | 0 | 829 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for virtualenv lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:28:22Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:57:58Z._
