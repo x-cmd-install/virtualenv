@@ -14,12 +14,12 @@ x install virtualenv
 
 ## Code insight
 
-Total: **42,592** lines of code across **236** files in the top 5 languages.
+Total: **42,687** lines of code across **238** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 30,042 | 998 | 5,760 | 198 |
-| ReStructuredText | 5,999 | 0 | 2,520 | 20 |
+| Python | 30,125 | 1,002 | 5,775 | 198 |
+| ReStructuredText | 6,011 | 0 | 2,521 | 22 |
 | Toml | 5,046 | 13 | 970 | 5 |
 | Json | 596 | 0 | 0 | 9 |
 | Sh | 251 | 31 | 29 | 4 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `21.15.14` (2026-11-27)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 5,070 · **Forks**: 1,152 · **Open issues**: 1,488 · **Contributors**: 235
+- **Stars**: 5,070 · **Forks**: 1,152 · **Open issues**: 1,489 · **Contributors**: 235
 
 ## Totals (cumulative)
 
-- **Releases**: 309 · **Merged PRs**: 1799 · **Open PRs**: 5 · **Closed issues**: 1488 · **Open issues**: 0 · **Commits**: 1690
+- **Releases**: 309 · **Merged PRs**: 1801 · **Open PRs**: 4 · **Closed issues**: 1489 · **Open issues**: 0 · **Commits**: 1692
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 12 | 203 | 5 | 47 | 0 | 135 |
-| last60d | 2026-10-02 | 26 | 310 | 5 | 51 | 0 | 272 |
-| 90d | 2026-09-02 | 47 | 447 | 5 | 59 | 0 | 440 |
-| last180d | 2026-06-04 | 62 | 507 | 5 | 67 | 0 | 512 |
-| 360d | 2025-12-06 | 80 | 623 | 5 | 97 | 0 | 656 |
-| last720d | 2024-12-11 | 98 | 733 | 5 | 147 | 0 | 833 |
+| 30d | 2026-11-02 | 12 | 203 | 4 | 48 | 0 | 137 |
+| last60d | 2026-10-03 | 24 | 312 | 4 | 52 | 0 | 274 |
+| 90d | 2026-09-03 | 47 | 447 | 4 | 60 | 0 | 442 |
+| last180d | 2026-06-05 | 62 | 509 | 4 | 66 | 0 | 514 |
+| 360d | 2025-12-07 | 80 | 625 | 4 | 98 | 0 | 658 |
+| last720d | 2024-12-12 | 98 | 735 | 4 | 148 | 0 | 835 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for virtualenv lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:47:00Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:40:32Z._
