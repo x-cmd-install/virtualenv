@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 12 | 203 | 4 | 48 | 0 | 137 |
-| last60d | 2026-10-03 | 24 | 312 | 4 | 52 | 0 | 274 |
-| 90d | 2026-09-03 | 47 | 447 | 4 | 60 | 0 | 442 |
-| last180d | 2026-06-05 | 62 | 509 | 4 | 66 | 0 | 514 |
-| 360d | 2025-12-07 | 80 | 625 | 4 | 98 | 0 | 658 |
-| last720d | 2024-12-12 | 98 | 735 | 4 | 148 | 0 | 835 |
+| 30d | 2026-11-04 | 11 | 187 | 4 | 48 | 0 | 137 |
+| last60d | 2026-10-05 | 24 | 310 | 4 | 52 | 0 | 274 |
+| 90d | 2026-09-05 | 47 | 447 | 4 | 60 | 0 | 442 |
+| last180d | 2026-06-07 | 62 | 508 | 4 | 64 | 0 | 514 |
+| 360d | 2025-12-09 | 80 | 625 | 4 | 98 | 0 | 658 |
+| last720d | 2024-12-14 | 98 | 735 | 4 | 148 | 0 | 835 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for virtualenv lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:40:32Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:13:06Z._
