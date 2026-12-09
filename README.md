@@ -14,23 +14,23 @@ x install virtualenv
 
 ## Code insight
 
-Total: **42,852** lines of code across **234** files in the top 5 languages.
+Total: **43,090** lines of code across **233** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 30,305 | 982 | 5,832 | 195 |
-| ReStructuredText | 6,040 | 0 | 2,536 | 21 |
-| Toml | 5,002 | 13 | 965 | 5 |
+| Python | 30,515 | 991 | 5,885 | 196 |
+| ReStructuredText | 6,066 | 0 | 2,544 | 19 |
+| Toml | 5,004 | 13 | 965 | 5 |
 | Json | 596 | 0 | 0 | 9 |
-| Sh | 251 | 31 | 29 | 4 |
+| Sh | 251 | 33 | 29 | 4 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.9 / 10**
+Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 7/24 approved changesets -- score normalized to 2
+- **Code-Review** (4/10) — Found 10/23 approved changesets -- score normalized to 4
 - **Vulnerabilities** (0/10) — 44 existing vulnerabilities detected
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
@@ -42,38 +42,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `21.16.0` (2026-12-05)
-- **Last commit**: 2026-12-06
+- **Latest**: `21.17.0` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 5,069 · **Forks**: 1,158 · **Open issues**: 1,490 · **Contributors**: 238
+- **Stars**: 5,070 · **Forks**: 1,158 · **Open issues**: 1,490 · **Contributors**: 240
 
 ## Totals (cumulative)
 
-- **Releases**: 310 · **Merged PRs**: 1809 · **Open PRs**: 7 · **Closed issues**: 1489 · **Open issues**: 1 · **Commits**: 1701
+- **Releases**: 311 · **Merged PRs**: 1820 · **Open PRs**: 0 · **Closed issues**: 1490 · **Open issues**: 0 · **Commits**: 1713
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 9 | 176 | 7 | 48 | 1 | 119 |
-| last60d | 2026-10-09 | 24 | 312 | 7 | 52 | 1 | 269 |
-| 90d | 2026-09-09 | 48 | 453 | 7 | 60 | 1 | 447 |
-| last180d | 2026-06-11 | 63 | 510 | 7 | 64 | 1 | 514 |
-| 360d | 2025-12-13 | 81 | 633 | 7 | 98 | 1 | 666 |
-| last720d | 2024-12-18 | 99 | 743 | 7 | 148 | 1 | 844 |
+| 30d | 2026-11-09 | 10 | 184 | 0 | 49 | 0 | 131 |
+| last60d | 2026-10-10 | 25 | 324 | 0 | 53 | 0 | 281 |
+| 90d | 2026-09-10 | 48 | 464 | 0 | 61 | 0 | 459 |
+| last180d | 2026-06-12 | 63 | 521 | 0 | 65 | 0 | 526 |
+| 360d | 2025-12-14 | 82 | 645 | 0 | 99 | 0 | 678 |
+| last720d | 2024-12-19 | 100 | 755 | 0 | 149 | 0 | 856 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.16.0/virtualenv.cdx.json) | 1.0 MiB | `other` |
-| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.16.0/virtualenv.pyz) | 8.5 MiB | `other` |
-| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.16.0/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
-| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.16.0/virtualenv.pyz.intoto.jsonl) | 10.5 KiB | `other` |
-| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.16.0/virtualenv.spdx.json) | 81.1 KiB | `other` |
+| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.0/virtualenv.cdx.json) | 1.0 MiB | `other` |
+| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.17.0/virtualenv.pyz) | 8.5 MiB | `other` |
+| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.0/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
+| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.17.0/virtualenv.pyz.intoto.jsonl) | 9.9 KiB | `other` |
+| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.0/virtualenv.spdx.json) | 81.1 KiB | `other` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for virtualenv lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:17:43Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:18:28Z._
