@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/pypa/virtualenv/releases/476026411",
-  "assets_url": "https://api.github.com/repos/pypa/virtualenv/releases/476026411/assets",
-  "upload_url": "https://uploads.github.com/repos/pypa/virtualenv/releases/476026411/assets{?name,label}",
-  "html_url": "https://github.com/pypa/virtualenv/releases/tag/21.17.2",
-  "id": 476026411,
+  "url": "https://api.github.com/repos/pypa/virtualenv/releases/477135596",
+  "assets_url": "https://api.github.com/repos/pypa/virtualenv/releases/477135596/assets",
+  "upload_url": "https://uploads.github.com/repos/pypa/virtualenv/releases/477135596/assets{?name,label}",
+  "html_url": "https://github.com/pypa/virtualenv/releases/tag/21.17.3",
+  "id": 477135596,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOABYSSs4cX5Yr",
-  "tag_name": "21.17.2",
+  "node_id": "RE_kwDOABYSSs4ccILs",
+  "tag_name": "21.17.3",
   "target_commitish": "main",
-  "name": "21.17.2",
+  "name": "21.17.3",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-10T00:56:41Z",
-  "updated_at": "2026-12-10T00:59:29Z",
-  "published_at": "2026-12-10T00:59:29Z",
+  "created_at": "2026-12-10T18:40:50Z",
+  "updated_at": "2026-12-10T18:43:44Z",
+  "published_at": "2026-12-10T18:43:44Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/858021133",
-      "id": 858021133,
-      "node_id": "RA_kwDOABYSSs4zJF0N",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/861776066",
+      "id": 861776066,
+      "node_id": "RA_kwDOABYSSs4zXajC",
       "name": "virtualenv.cdx.json",
       "label": "",
       "uploader": {
@@ -66,16 +66,16 @@
       "content_type": "application/json",
       "state": "uploaded",
       "size": 1063624,
-      "digest": "sha256:82001aa37164ae2dc9ec4c408348b3539a93fa0f4562c4bdaf054ffda417f313",
-      "download_count": 3,
-      "created_at": "2026-12-10T00:59:22Z",
-      "updated_at": "2026-12-10T00:59:23Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.cdx.json"
+      "digest": "sha256:7ecd7172a86c2ede72603f1a35c8a818c9c41796892c362ee4e5d3883e354dba",
+      "download_count": 2,
+      "created_at": "2026-12-10T18:43:35Z",
+      "updated_at": "2026-12-10T18:43:36Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.cdx.json"
     },
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/858021178",
-      "id": 858021178,
-      "node_id": "RA_kwDOABYSSs4zJF06",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/861776197",
+      "id": 861776197,
+      "node_id": "RA_kwDOABYSSs4zXalF",
       "name": "virtualenv.pyz",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 8934551,
-      "digest": "sha256:67a3d5bcf51f1af4971536d88ca6ca396934f15648965a7c3ebac7baaaee8286",
-      "download_count": 5,
-      "created_at": "2026-12-10T00:59:24Z",
-      "updated_at": "2026-12-10T00:59:25Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.pyz"
+      "size": 8934347,
+      "digest": "sha256:5546b613c9de94f6a1ab05d1dc6c23defa6b37a09397ef523772ec83b9fcca46",
+      "download_count": 9,
+      "created_at": "2026-12-10T18:43:37Z",
+      "updated_at": "2026-12-10T18:43:38Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.pyz"
     },
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/858021258",
-      "id": 858021258,
-      "node_id": "RA_kwDOABYSSs4zJF2K",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/861776401",
+      "id": 861776401,
+      "node_id": "RA_kwDOABYSSs4zXaoR",
       "name": "virtualenv.pyz.cdx.json",
       "label": "",
       "uploader": {
@@ -138,16 +138,16 @@
       "content_type": "application/json",
       "state": "uploaded",
       "size": 2299587,
-      "digest": "sha256:6fba2b7a4083f10cc306e85552a6d4afbe7c6507dc131e4f6bddfe17d906bdf4",
-      "download_count": 3,
-      "created_at": "2026-12-10T00:59:26Z",
-      "updated_at": "2026-12-10T00:59:26Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.pyz.cdx.json"
+      "digest": "sha256:83ffa1235fbf1c992a47c42adb7adaf09df74e0aa691b72adcff77b59e320a1d",
+      "download_count": 2,
+      "created_at": "2026-12-10T18:43:39Z",
+      "updated_at": "2026-12-10T18:43:40Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.pyz.cdx.json"
     },
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/858021339",
-      "id": 858021339,
-      "node_id": "RA_kwDOABYSSs4zJF3b",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/861776496",
+      "id": 861776496,
+      "node_id": "RA_kwDOABYSSs4zXapw",
       "name": "virtualenv.pyz.intoto.jsonl",
       "label": "",
       "uploader": {
@@ -173,17 +173,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 10429,
-      "digest": "sha256:7e2a683f40daa1f56f9366acbca8c2ee26de24485630c0aec2187d94083f32bb",
-      "download_count": 4,
-      "created_at": "2026-12-10T00:59:27Z",
-      "updated_at": "2026-12-10T00:59:28Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.pyz.intoto.jsonl"
+      "size": 10523,
+      "digest": "sha256:761019e6183aa069f17f2caf8f64023358f9c01923992af94214a19f3b061329",
+      "download_count": 3,
+      "created_at": "2026-12-10T18:43:41Z",
+      "updated_at": "2026-12-10T18:43:41Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.pyz.intoto.jsonl"
     },
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/858021392",
-      "id": 858021392,
-      "node_id": "RA_kwDOABYSSs4zJF4Q",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/861776615",
+      "id": 861776615,
+      "node_id": "RA_kwDOABYSSs4zXarn",
       "name": "virtualenv.spdx.json",
       "label": "",
       "uploader": {
@@ -210,15 +210,15 @@
       "content_type": "application/json",
       "state": "uploaded",
       "size": 83089,
-      "digest": "sha256:987765385b218691a0f3d537ce013e5050934dff57002bc73a6fb0d5e09d9ab7",
-      "download_count": 3,
-      "created_at": "2026-12-10T00:59:28Z",
-      "updated_at": "2026-12-10T00:59:29Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.spdx.json"
+      "digest": "sha256:cd213f96dd72e7fee7c2150fc875f732c2f137ae90d062d84935d0036354256f",
+      "download_count": 2,
+      "created_at": "2026-12-10T18:43:42Z",
+      "updated_at": "2026-12-10T18:43:43Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.spdx.json"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/pypa/virtualenv/tarball/21.17.2",
-  "zipball_url": "https://api.github.com/repos/pypa/virtualenv/zipball/21.17.2",
-  "body": "<a name=\"release-21-17-2-fixed\"></a>\n\n### Bug fixes\n\n- Plugins can pass an extraction directory as a `Path` to `AppData.ensure_extracted` or `AppData.extract` when running from the zipapp. Both methods also accept a function that returns the directory ([#3810](https://github.com/pypa/virtualenv/pull/3810)) by @arod19, Gemini and @gaborbernat.\n- Show the error of the `venv` creator, and of the other helper processes virtualenv runs, when their output is not UTF-8. Python on Windows writes it in the locale code page, so a failed `--creator venv` run for a destination such as `envé` printed a `UnicodeDecodeError` traceback and `None` in place of the error ([#3809](https://github.com/pypa/virtualenv/pull/3809)) by @Xeltic69.\n\n[🐍 PyPI release](https://pypi.org/project/virtualenv/21.17.2/)\n\n[📜 Full Changelog](https://github.com/pypa/virtualenv/compare/21.17.1...21.17.2)\n",
+  "tarball_url": "https://api.github.com/repos/pypa/virtualenv/tarball/21.17.3",
+  "zipball_url": "https://api.github.com/repos/pypa/virtualenv/zipball/21.17.3",
+  "body": "<a name=\"release-21-17-3-fixed\"></a>\n\n### Bug fixes\n\n- Fix creation with Apple's Python framework when a discovery plugin returns a virtual environment's interpreter ([#3811](https://github.com/pypa/virtualenv/pull/3811)) by @arod19, Gemini and @gaborbernat.\n- Preserve literal equals signs in activation prompts and environment paths under zsh's `EQUALS` and `MAGIC_EQUAL_SUBST` options ([#3813](https://github.com/pypa/virtualenv/pull/3813)) by @TranHoaiPhu and @gaborbernat.\n\n[🐍 PyPI release](https://pypi.org/project/virtualenv/21.17.3/)\n\n[📜 Full Changelog](https://github.com/pypa/virtualenv/compare/21.17.2...21.17.3)\n",
   "mentions_count": 3
 }
