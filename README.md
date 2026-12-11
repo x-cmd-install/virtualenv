@@ -14,12 +14,12 @@ x install virtualenv
 
 ## Code insight
 
-Total: **43,252** lines of code across **233** files in the top 5 languages.
+Total: **43,363** lines of code across **234** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 30,647 | 1,000 | 5,916 | 196 |
-| ReStructuredText | 6,096 | 0 | 2,554 | 19 |
+| Python | 30,745 | 999 | 5,929 | 196 |
+| ReStructuredText | 6,109 | 0 | 2,559 | 20 |
 | Toml | 5,004 | 13 | 965 | 5 |
 | Json | 596 | 0 | 0 | 9 |
 | Sh | 251 | 33 | 29 | 4 |
@@ -41,38 +41,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `21.17.2` (2026-12-10)
+- **Latest**: `21.17.3` (2026-12-10)
 - **Last commit**: 2026-12-10
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 5,070 · **Forks**: 1,160 · **Open issues**: 1,490 · **Contributors**: 241
+- **Stars**: 5,071 · **Forks**: 1,159 · **Open issues**: 1,491 · **Contributors**: 241
 
 ## Totals (cumulative)
 
-- **Releases**: 313 · **Merged PRs**: 1825 · **Open PRs**: 1 · **Closed issues**: 1490 · **Open issues**: 0 · **Commits**: 1720
+- **Releases**: 314 · **Merged PRs**: 1829 · **Open PRs**: 2 · **Closed issues**: 1491 · **Open issues**: 0 · **Commits**: 1725
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 12 | 185 | 1 | 49 | 0 | 138 |
-| last60d | 2026-10-11 | 27 | 326 | 1 | 53 | 0 | 288 |
-| 90d | 2026-09-11 | 50 | 468 | 1 | 61 | 0 | 466 |
-| last180d | 2026-06-13 | 65 | 524 | 1 | 65 | 0 | 533 |
-| 360d | 2025-12-15 | 84 | 649 | 1 | 98 | 0 | 685 |
-| last720d | 2024-12-20 | 100 | 760 | 1 | 149 | 0 | 863 |
+| 30d | 2026-11-11 | 13 | 185 | 2 | 50 | 0 | 142 |
+| last60d | 2026-10-12 | 28 | 326 | 2 | 54 | 0 | 292 |
+| 90d | 2026-09-12 | 51 | 471 | 2 | 62 | 0 | 470 |
+| last180d | 2026-06-14 | 65 | 528 | 2 | 66 | 0 | 537 |
+| 360d | 2025-12-16 | 85 | 653 | 2 | 99 | 0 | 689 |
+| last720d | 2024-12-21 | 100 | 764 | 2 | 150 | 0 | 866 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.cdx.json) | 1.0 MiB | `other` |
-| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.pyz) | 8.5 MiB | `other` |
-| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
-| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.pyz.intoto.jsonl) | 10.2 KiB | `other` |
-| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.spdx.json) | 81.1 KiB | `other` |
+| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.cdx.json) | 1.0 MiB | `other` |
+| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.pyz) | 8.5 MiB | `other` |
+| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
+| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.pyz.intoto.jsonl) | 10.3 KiB | `other` |
+| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.spdx.json) | 81.1 KiB | `other` |
 
 ## Improve this data
 
@@ -83,4 +83,4 @@ Install metadata for virtualenv lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:41:20Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:07:08Z._

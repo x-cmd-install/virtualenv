@@ -14,12 +14,12 @@ x install virtualenv
 
 ## 代码洞察
 
-合计: **43,252** 行代码（覆盖前 5 种语言、共 **233** 个文件）。
+合计: **43,363** 行代码（覆盖前 5 种语言、共 **234** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 30,647 | 1,000 | 5,916 | 196 |
-| ReStructuredText | 6,096 | 0 | 2,554 | 19 |
+| Python | 30,745 | 999 | 5,929 | 196 |
+| ReStructuredText | 6,109 | 0 | 2,559 | 20 |
 | Toml | 5,004 | 13 | 965 | 5 |
 | Json | 596 | 0 | 0 | 9 |
 | Sh | 251 | 33 | 29 | 4 |
@@ -41,38 +41,38 @@ x install virtualenv
 
 ## 发布
 
-- **最新版本**: `21.17.2` (2026-12-10)
+- **最新版本**: `21.17.3` (2026-12-10)
 - **最近提交**: 2026-12-10
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 5,070 · **Fork**: 1,160 · **开放 issue**: 1,490 · **贡献者**: 241
+- **Star**: 5,071 · **Fork**: 1,159 · **开放 issue**: 1,491 · **贡献者**: 241
 
 ## 累计统计
 
-- **发布数**: 313 · **已合并 PR**: 1825 · **开放 PR**: 1 · **已关闭 issue**: 1490 · **开放 issue**: 0 · **提交数**: 1720
+- **发布数**: 314 · **已合并 PR**: 1829 · **开放 PR**: 2 · **已关闭 issue**: 1491 · **开放 issue**: 0 · **提交数**: 1725
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 12 | 185 | 1 | 49 | 0 | 138 |
-| last60d | 2026-10-11 | 27 | 326 | 1 | 53 | 0 | 288 |
-| 90d | 2026-09-11 | 50 | 468 | 1 | 61 | 0 | 466 |
-| last180d | 2026-06-13 | 65 | 524 | 1 | 65 | 0 | 533 |
-| 360d | 2025-12-15 | 84 | 649 | 1 | 98 | 0 | 685 |
-| last720d | 2024-12-20 | 100 | 760 | 1 | 149 | 0 | 863 |
+| 30d | 2026-11-11 | 13 | 185 | 2 | 50 | 0 | 142 |
+| last60d | 2026-10-12 | 28 | 326 | 2 | 54 | 0 | 292 |
+| 90d | 2026-09-12 | 51 | 471 | 2 | 62 | 0 | 470 |
+| last180d | 2026-06-14 | 65 | 528 | 2 | 66 | 0 | 537 |
+| 360d | 2025-12-16 | 85 | 653 | 2 | 99 | 0 | 689 |
+| last720d | 2024-12-21 | 100 | 764 | 2 | 150 | 0 | 866 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.cdx.json) | 1.0 MiB | `other` |
-| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.pyz) | 8.5 MiB | `other` |
-| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
-| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.pyz.intoto.jsonl) | 10.2 KiB | `other` |
-| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.2/virtualenv.spdx.json) | 81.1 KiB | `other` |
+| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.cdx.json) | 1.0 MiB | `other` |
+| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.pyz) | 8.5 MiB | `other` |
+| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
+| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.pyz.intoto.jsonl) | 10.3 KiB | `other` |
+| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.3/virtualenv.spdx.json) | 81.1 KiB | `other` |
 
 ## 改进这些数据
 
@@ -83,4 +83,4 @@ virtualenv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:41:22Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:07:09Z._
