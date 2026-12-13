@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/pypa/virtualenv/releases/478605538",
-  "assets_url": "https://api.github.com/repos/pypa/virtualenv/releases/478605538/assets",
-  "upload_url": "https://uploads.github.com/repos/pypa/virtualenv/releases/478605538/assets{?name,label}",
-  "html_url": "https://github.com/pypa/virtualenv/releases/tag/21.17.4",
-  "id": 478605538,
+  "url": "https://api.github.com/repos/pypa/virtualenv/releases/479624871",
+  "assets_url": "https://api.github.com/repos/pypa/virtualenv/releases/479624871/assets",
+  "upload_url": "https://uploads.github.com/repos/pypa/virtualenv/releases/479624871/assets{?name,label}",
+  "html_url": "https://github.com/pypa/virtualenv/releases/tag/21.17.5",
+  "id": 479624871,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOABYSSs4chvDi",
-  "tag_name": "21.17.4",
+  "node_id": "RE_kwDOABYSSs4cln6n",
+  "tag_name": "21.17.5",
   "target_commitish": "main",
-  "name": "21.17.4",
+  "name": "21.17.5",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-11T17:42:52Z",
-  "updated_at": "2026-12-11T17:45:36Z",
-  "published_at": "2026-12-11T17:45:36Z",
+  "created_at": "2026-12-12T16:16:50Z",
+  "updated_at": "2026-12-12T16:19:25Z",
+  "published_at": "2026-12-12T16:19:25Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/866501807",
-      "id": 866501807,
-      "node_id": "RA_kwDOABYSSs4zpcSv",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/870824877",
+      "id": 870824877,
+      "node_id": "RA_kwDOABYSSs4z57ut",
       "name": "virtualenv.cdx.json",
       "label": "",
       "uploader": {
@@ -66,16 +66,16 @@
       "content_type": "application/json",
       "state": "uploaded",
       "size": 1063624,
-      "digest": "sha256:7cb11fd9021db66c282978a0454f86d30432abb0e67633a998bdb7439b4a3d23",
-      "download_count": 4,
-      "created_at": "2026-12-11T17:45:27Z",
-      "updated_at": "2026-12-11T17:45:27Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.4/virtualenv.cdx.json"
+      "digest": "sha256:cbd48efcd5b33de8196f226ca4b00fef46ab57734503822adeecc668abef82b3",
+      "download_count": 2,
+      "created_at": "2026-12-12T16:19:18Z",
+      "updated_at": "2026-12-12T16:19:19Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.cdx.json"
     },
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/866501907",
-      "id": 866501907,
-      "node_id": "RA_kwDOABYSSs4zpcUT",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/870824957",
+      "id": 870824957,
+      "node_id": "RA_kwDOABYSSs4z57v9",
       "name": "virtualenv.pyz",
       "label": "",
       "uploader": {
@@ -101,17 +101,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 8935244,
-      "digest": "sha256:28ecdd997baceb016102f2a99bcc69a41cc803aa4b93ea0c5ca885313ae8844c",
-      "download_count": 8,
-      "created_at": "2026-12-11T17:45:28Z",
-      "updated_at": "2026-12-11T17:45:30Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.4/virtualenv.pyz"
+      "size": 8935666,
+      "digest": "sha256:be08ef8b0fe5dfa62ed84d3aa7a34e15bc5c2ffdd6433b0479bbccea7d7177d4",
+      "download_count": 7,
+      "created_at": "2026-12-12T16:19:19Z",
+      "updated_at": "2026-12-12T16:19:20Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.pyz"
     },
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/866502083",
-      "id": 866502083,
-      "node_id": "RA_kwDOABYSSs4zpcXD",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/870825075",
+      "id": 870825075,
+      "node_id": "RA_kwDOABYSSs4z57xz",
       "name": "virtualenv.pyz.cdx.json",
       "label": "",
       "uploader": {
@@ -138,16 +138,16 @@
       "content_type": "application/json",
       "state": "uploaded",
       "size": 2299587,
-      "digest": "sha256:a390e0f5f2f4cbef8d9062187f94fdc26c7e3c98916a2fb4014fa19026182929",
-      "download_count": 4,
-      "created_at": "2026-12-11T17:45:31Z",
-      "updated_at": "2026-12-11T17:45:32Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.4/virtualenv.pyz.cdx.json"
+      "digest": "sha256:26459706d2b2c54e44153a6be5e88edda2c066baa3904e6794f63dfde25f4e7d",
+      "download_count": 2,
+      "created_at": "2026-12-12T16:19:21Z",
+      "updated_at": "2026-12-12T16:19:22Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.pyz.cdx.json"
     },
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/866502209",
-      "id": 866502209,
-      "node_id": "RA_kwDOABYSSs4zpcZB",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/870825160",
+      "id": 870825160,
+      "node_id": "RA_kwDOABYSSs4z57zI",
       "name": "virtualenv.pyz.intoto.jsonl",
       "label": "",
       "uploader": {
@@ -173,17 +173,17 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 10232,
-      "digest": "sha256:102b65c2e8a1c488046a59e7634bebfe138a3909b2a02f1d5fa69f49eff8be59",
-      "download_count": 5,
-      "created_at": "2026-12-11T17:45:33Z",
-      "updated_at": "2026-12-11T17:45:33Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.4/virtualenv.pyz.intoto.jsonl"
+      "size": 10341,
+      "digest": "sha256:947cf0c4894c507e47339bf07c053d5a20bd6831f50bfc192fd6828ca6ccc1bc",
+      "download_count": 3,
+      "created_at": "2026-12-12T16:19:22Z",
+      "updated_at": "2026-12-12T16:19:23Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.pyz.intoto.jsonl"
     },
     {
-      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/866502323",
-      "id": 866502323,
-      "node_id": "RA_kwDOABYSSs4zpcaz",
+      "url": "https://api.github.com/repos/pypa/virtualenv/releases/assets/870825243",
+      "id": 870825243,
+      "node_id": "RA_kwDOABYSSs4z570b",
       "name": "virtualenv.spdx.json",
       "label": "",
       "uploader": {
@@ -210,15 +210,15 @@
       "content_type": "application/json",
       "state": "uploaded",
       "size": 83089,
-      "digest": "sha256:5c5a07531bc5df3fcd7408e7776d60fe49e201441b6299e7204d89f2b56f5d83",
-      "download_count": 4,
-      "created_at": "2026-12-11T17:45:34Z",
-      "updated_at": "2026-12-11T17:45:35Z",
-      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.4/virtualenv.spdx.json"
+      "digest": "sha256:72f7df9716e296135734a8f0b70b0af00b443d1039671da4be026b92421b2a29",
+      "download_count": 2,
+      "created_at": "2026-12-12T16:19:24Z",
+      "updated_at": "2026-12-12T16:19:24Z",
+      "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.spdx.json"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/pypa/virtualenv/tarball/21.17.4",
-  "zipball_url": "https://api.github.com/repos/pypa/virtualenv/zipball/21.17.4",
-  "body": "<a name=\"release-21-17-4-fixed\"></a>\n\n### Bug fixes\n\n- Fall back to the bundled seed wheel when a cached wheel update has a null discovery date or a non-string source ([#3818](https://github.com/pypa/virtualenv/pull/3818)) by @arod19, Gemini and @gaborbernat.\n- A path set for `--python` or `--try-first-with` through a `VIRTUALENV_*` variable or `virtualenv.ini` is no longer cut at the path separator (`:` on POSIX, `;` on Windows) or at a line boundary other than a newline, such as U+2028. Two values joined by the path separator now read as one value; put each on its own line or separate them with commas. The same holds for list options that plugins add with `ExtendAction`; a plugin option that should split at the path separator, the way `PATH` does, registers with `PathListAction` instead. Of the built-in options, only `--extra-search-dir` splits at the path separator. A path with a comma still needs one value per line, see the environment variable section of the usage guide ([#3816](https://github.com/pypa/virtualenv/pull/3816)) by @gaborbernat.\n- The `pip` seeder no longer runs the `.pth` files and `sitecustomize` module already in a destination reused without `--clear`; pip now installs the seed packages with `site` turned off ([#3817](https://github.com/pypa/virtualenv/pull/3817)) by @gaborbernat.\n\n[🐍 PyPI release](https://pypi.org/project/virtualenv/21.17.4/)\n\n[📜 Full Changelog](https://github.com/pypa/virtualenv/compare/21.17.3...21.17.4)\n",
+  "tarball_url": "https://api.github.com/repos/pypa/virtualenv/tarball/21.17.5",
+  "zipball_url": "https://api.github.com/repos/pypa/virtualenv/zipball/21.17.5",
+  "body": "<a name=\"release-21-17-5-fixed\"></a>\n\n### Bug fixes\n\n- Fix environment creation with `--creator venv` when no builtin creator recognizes the Python implementation ([#3820](https://github.com/pypa/virtualenv/pull/3820)) by @arod19, Gemini and @gaborbernat.\n- In csh and tcsh, any nonempty `VIRTUAL_ENV_DISABLE_PROMPT` value now disables the prompt prefix, including spaces and operators. Activation and deactivation preserve newlines in `PKG_CONFIG_PATH`, `TCL_LIBRARY` and `TK_LIBRARY` ([#3821](https://github.com/pypa/virtualenv/pull/3821)) by @arod19, Gemini and @gaborbernat.\n\n[🐍 PyPI release](https://pypi.org/project/virtualenv/21.17.5/)\n\n[📜 Full Changelog](https://github.com/pypa/virtualenv/compare/21.17.4...21.17.5)\n",
   "mentions_count": 2
 }
