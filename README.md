@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `21.17.5` (2026-12-12)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-14
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 5,070 · **Forks**: 1,163 · **Open issues**: 1,491 · **Contributors**: 242
+- **Stars**: 5,070 · **Forks**: 1,164 · **Open issues**: 1,491 · **Contributors**: 243
 
 ## Totals (cumulative)
 
-- **Releases**: 316 · **Merged PRs**: 1836 · **Open PRs**: 1 · **Closed issues**: 1491 · **Open issues**: 0 · **Commits**: 1734
+- **Releases**: 316 · **Merged PRs**: 1837 · **Open PRs**: 5 · **Closed issues**: 1491 · **Open issues**: 0 · **Commits**: 1735
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 15 | 186 | 1 | 49 | 0 | 110 |
-| last60d | 2026-10-14 | 29 | 331 | 1 | 54 | 0 | 238 |
-| 90d | 2026-09-14 | 53 | 477 | 1 | 62 | 0 | 433 |
-| last180d | 2026-06-16 | 67 | 533 | 1 | 65 | 0 | 544 |
-| 360d | 2025-12-18 | 87 | 660 | 1 | 99 | 0 | 699 |
-| last720d | 2024-12-23 | 100 | 771 | 1 | 150 | 0 | 875 |
+| 30d | 2026-11-14 | 15 | 186 | 5 | 49 | 0 | 111 |
+| last60d | 2026-10-15 | 29 | 330 | 5 | 54 | 0 | 239 |
+| 90d | 2026-09-15 | 53 | 478 | 5 | 62 | 0 | 434 |
+| last180d | 2026-06-17 | 66 | 533 | 5 | 65 | 0 | 545 |
+| 360d | 2025-12-19 | 87 | 661 | 5 | 99 | 0 | 700 |
+| last720d | 2024-12-24 | 100 | 772 | 5 | 150 | 0 | 876 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for virtualenv lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:18:12Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:58:08Z._
