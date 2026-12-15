@@ -14,22 +14,23 @@ x install virtualenv
 
 ## Code insight
 
-Total: **43,690** lines of code across **235** files in the top 5 languages.
+Total: **44,054** lines of code across **232** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 30,999 | 998 | 5,978 | 196 |
-| ReStructuredText | 6,182 | 0 | 2,584 | 21 |
-| Toml | 5,004 | 13 | 965 | 5 |
+| Python | 31,295 | 998 | 6,037 | 195 |
+| ReStructuredText | 6,230 | 0 | 2,605 | 19 |
+| Toml | 5,024 | 16 | 970 | 5 |
 | Json | 596 | 0 | 0 | 9 |
 | Sh | 251 | 33 | 29 | 4 |
 
 ## OpenSSF Scorecard
 
-Overall score: **8.1 / 10**
+Overall score: **8 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (4/10) — Found 14/29 approved changesets -- score normalized to 4
 - **Vulnerabilities** (0/10) — 44 existing vulnerabilities detected
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
@@ -41,38 +42,38 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `21.17.5` (2026-12-12)
-- **Last commit**: 2026-12-14
+- **Latest**: `21.18.1` (2026-12-15)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 5,070 · **Forks**: 1,164 · **Open issues**: 1,491 · **Contributors**: 243
+- **Stars**: 5,068 · **Forks**: 1,164 · **Open issues**: 1,491 · **Contributors**: 245
 
 ## Totals (cumulative)
 
-- **Releases**: 316 · **Merged PRs**: 1837 · **Open PRs**: 5 · **Closed issues**: 1491 · **Open issues**: 0 · **Commits**: 1735
+- **Releases**: 318 · **Merged PRs**: 1847 · **Open PRs**: 2 · **Closed issues**: 1491 · **Open issues**: 0 · **Commits**: 1747
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 15 | 186 | 5 | 49 | 0 | 111 |
-| last60d | 2026-10-15 | 29 | 330 | 5 | 54 | 0 | 239 |
-| 90d | 2026-09-15 | 53 | 478 | 5 | 62 | 0 | 434 |
-| last180d | 2026-06-17 | 66 | 533 | 5 | 65 | 0 | 545 |
-| 360d | 2025-12-19 | 87 | 661 | 5 | 99 | 0 | 700 |
-| last720d | 2024-12-24 | 100 | 772 | 5 | 150 | 0 | 876 |
+| 30d | 2026-11-15 | 17 | 196 | 2 | 49 | 0 | 123 |
+| last60d | 2026-10-16 | 31 | 301 | 2 | 54 | 0 | 251 |
+| 90d | 2026-09-16 | 54 | 483 | 2 | 61 | 0 | 446 |
+| last180d | 2026-06-18 | 68 | 543 | 2 | 65 | 0 | 557 |
+| 360d | 2025-12-20 | 89 | 671 | 2 | 99 | 0 | 712 |
+| last720d | 2024-12-25 | 100 | 782 | 2 | 150 | 0 | 888 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.cdx.json) | 1.0 MiB | `other` |
-| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.pyz) | 8.5 MiB | `other` |
-| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
-| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.pyz.intoto.jsonl) | 10.1 KiB | `other` |
-| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.spdx.json) | 81.1 KiB | `other` |
+| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.cdx.json) | 1.0 MiB | `other` |
+| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.pyz) | 8.5 MiB | `other` |
+| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
+| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.pyz.intoto.jsonl) | 10.2 KiB | `other` |
+| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.spdx.json) | 81.5 KiB | `other` |
 
 ## Improve this data
 
@@ -83,4 +84,4 @@ Install metadata for virtualenv lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:58:08Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:03:41Z._

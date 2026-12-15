@@ -14,22 +14,23 @@ x install virtualenv
 
 ## 代码洞察
 
-合计: **43,690** 行代码（覆盖前 5 种语言、共 **235** 个文件）。
+合计: **44,054** 行代码（覆盖前 5 种语言、共 **232** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 30,999 | 998 | 5,978 | 196 |
-| ReStructuredText | 6,182 | 0 | 2,584 | 21 |
-| Toml | 5,004 | 13 | 965 | 5 |
+| Python | 31,295 | 998 | 6,037 | 195 |
+| ReStructuredText | 6,230 | 0 | 2,605 | 19 |
+| Toml | 5,024 | 16 | 970 | 5 |
 | Json | 596 | 0 | 0 | 9 |
 | Sh | 251 | 33 | 29 | 4 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **8.1 / 10**
+总评分: **8 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (4/10) — Found 14/29 approved changesets -- score normalized to 4
 - **Vulnerabilities** (0/10) — 44 existing vulnerabilities detected
 - **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
 
@@ -41,38 +42,38 @@ x install virtualenv
 
 ## 发布
 
-- **最新版本**: `21.17.5` (2026-12-12)
-- **最近提交**: 2026-12-14
+- **最新版本**: `21.18.1` (2026-12-15)
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 5 个
 
 ## 流行度
 
-- **Star**: 5,070 · **Fork**: 1,164 · **开放 issue**: 1,491 · **贡献者**: 243
+- **Star**: 5,068 · **Fork**: 1,164 · **开放 issue**: 1,491 · **贡献者**: 245
 
 ## 累计统计
 
-- **发布数**: 316 · **已合并 PR**: 1837 · **开放 PR**: 5 · **已关闭 issue**: 1491 · **开放 issue**: 0 · **提交数**: 1735
+- **发布数**: 318 · **已合并 PR**: 1847 · **开放 PR**: 2 · **已关闭 issue**: 1491 · **开放 issue**: 0 · **提交数**: 1747
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 15 | 186 | 5 | 49 | 0 | 111 |
-| last60d | 2026-10-15 | 29 | 330 | 5 | 54 | 0 | 239 |
-| 90d | 2026-09-15 | 53 | 478 | 5 | 62 | 0 | 434 |
-| last180d | 2026-06-17 | 66 | 533 | 5 | 65 | 0 | 545 |
-| 360d | 2025-12-19 | 87 | 661 | 5 | 99 | 0 | 700 |
-| last720d | 2024-12-24 | 100 | 772 | 5 | 150 | 0 | 876 |
+| 30d | 2026-11-15 | 17 | 196 | 2 | 49 | 0 | 123 |
+| last60d | 2026-10-16 | 31 | 301 | 2 | 54 | 0 | 251 |
+| 90d | 2026-09-16 | 54 | 483 | 2 | 61 | 0 | 446 |
+| last180d | 2026-06-18 | 68 | 543 | 2 | 65 | 0 | 557 |
+| 360d | 2025-12-20 | 89 | 671 | 2 | 99 | 0 | 712 |
+| last720d | 2024-12-25 | 100 | 782 | 2 | 150 | 0 | 888 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.cdx.json) | 1.0 MiB | `other` |
-| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.pyz) | 8.5 MiB | `other` |
-| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
-| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.pyz.intoto.jsonl) | 10.1 KiB | `other` |
-| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.17.5/virtualenv.spdx.json) | 81.1 KiB | `other` |
+| [virtualenv.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.cdx.json) | 1.0 MiB | `other` |
+| [virtualenv.pyz](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.pyz) | 8.5 MiB | `other` |
+| [virtualenv.pyz.cdx.json](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.pyz.cdx.json) | 2.2 MiB | `other` |
+| [virtualenv.pyz.intoto.jsonl](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.pyz.intoto.jsonl) | 10.2 KiB | `other` |
+| [virtualenv.spdx.json](https://github.com/pypa/virtualenv/releases/download/21.18.1/virtualenv.spdx.json) | 81.5 KiB | `other` |
 
 ## 改进这些数据
 
@@ -83,4 +84,4 @@ virtualenv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T13:58:09Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T21:03:42Z._
