@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8949179,
       "digest": "sha256:11c4c3b88e56e174211a9177cf82642c50b3af261cd778033859c2c93cd2d03a",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-18T00:03:50Z",
       "updated_at": "2026-12-18T00:03:51Z",
       "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.19.0/virtualenv.pyz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10379,
       "digest": "sha256:44bd2f29fab7aafd30c895a352db8c483dadb67a81d97479da63e09743b58bd1",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-18T00:03:54Z",
       "updated_at": "2026-12-18T00:03:55Z",
       "browser_download_url": "https://github.com/pypa/virtualenv/releases/download/21.19.0/virtualenv.pyz.intoto.jsonl"
